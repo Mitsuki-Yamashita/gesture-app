@@ -1,0 +1,30 @@
+/* ページ全体のフォント、中央揃え、背景色、余白を設定する。 */
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: #f0f4f8;
+  padding: 20px;
+}
+
+/* カメラ映像の幅を画面に合わせ、左右反転して鏡のように表示する。 */
+video {
+  width: 100%;
+  max-width: 480px;
+  background-color: #222;
+  border-radius: 12px;
+  transform: scaleX(-1);
+}
+
+/* 認識されたジェスチャー名を大きく青色で表示する。 */
+#result {
+  font-size: 36px;
+  color: #1565c0;
+}
+
+/* 操作ボタンに余白と押せることが分かるカーソルを設定する。 */
+button {
+  padding: 12px 20px;
+  margin: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
